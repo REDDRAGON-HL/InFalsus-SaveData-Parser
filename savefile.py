@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import math
 import os
 import struct
 import sys
@@ -65,6 +66,11 @@ def resolve_write_path(text):
     return p.resolve()
 
 
+def _is_save_name(name):
+    return (name.startswith('savestate_V') and name.endswith('.sav')
+            and name[len('savestate_V'):-4].isdigit())
+
+
 def find_save(explicit=None):
     """找存档文件"""
     if explicit:
@@ -77,7 +83,7 @@ def find_save(explicit=None):
         if not rel.is_dir():
             continue
         for entry in sorted(rel.iterdir()):
-            if entry.is_file() and entry.suffix.lower() == '.sav':
+            if entry.is_file() and _is_save_name(entry.name):
                 if best is None or entry.stat().st_mtime > best.stat().st_mtime:
                     best = entry
     return best
@@ -231,6 +237,142 @@ def decode_history(data, found, idmap):
     return out
 
 
+ARCADE_SONG_STATE = 20
+
+
+def _arcade_parse_at(data, s):
+    """从 s 起试解 ArcadeModeSaveState[V2]，只有正好吃到文件尾才算"""
+    n = len(data)
+    if s < 0 or s >= n:
+        return None
+    h = data[s]
+    if h not in (7, 10):
+        return None
+    pos = s + 1
+    if pos + 6 > n:
+        return None
+    currency = struct.unpack_from('<H', data, pos)[0]
+    dict_count = struct.unpack_from('<i', data, pos + 2)[0]
+    if not (0 <= dict_count <= 4096):
+        return None
+    pos += 6
+    if pos + dict_count * ARCADE_SONG_STATE > n:
+        return None
+    states = []
+    for k in range(dict_count):
+        o = pos + k * ARCADE_SONG_STATE
+        sid = struct.unpack_from('<I', data, o)[0]
+        fails = struct.unpack_from('<i', data, o + 4)[0]
+        inter = struct.unpack_from('<i', data, o + 8)[0]
+        clear = struct.unpack_from('<I', data, o + 12)[0]
+        first = struct.unpack_from('<i', data, o + 16)[0]
+        if not (1 <= sid <= 4096 and 0 <= fails <= 1000000
+                and -32 <= inter <= 64 and first in (0, 1)):
+            return None
+        states.append({'songId': sid, 'numCurrentFails': fails,
+                       'interferenceLevel': inter, 'clearState': clear,
+                       'hasFirstPlayedAfterLocate': bool(first)})
+    pos += dict_count * ARCADE_SONG_STATE
+    if pos + 12 > n:
+        return None
+    selected = data[pos]
+    pack = struct.unpack_from('<H', data, pos + 1)[0]
+    diff = data[pos + 3]
+    sort1 = struct.unpack_from('<i', data, pos + 4)[0]
+    sort2 = struct.unpack_from('<i', data, pos + 8)[0]
+    pos += 12
+    if not (diff in (0, 1, 2, 4, 8) and 0 <= sort1 <= 15 and 0 <= sort2 <= 15):
+        return None
+    pairs = None
+    intro = None
+    last_song = None
+    if h >= 8:
+        if pos + 4 > n:
+            return None
+        m = struct.unpack_from('<i', data, pos)[0]
+        pos += 4
+        if not (0 <= m <= 4096) or pos + m * 4 > n:
+            return None
+        pairs = []
+        for k in range(m):
+            p, sng = struct.unpack_from('<HH', data, pos + k * 4)
+            if sng > 4096:
+                return None
+            pairs.append((p, sng))
+        pos += m * 4
+    if h >= 9:
+        if pos + 1 > n:
+            return None
+        intro = bool(data[pos])
+        pos += 1
+    if h >= 10:
+        if pos + 2 > n:
+            return None
+        last_song = struct.unpack_from('<H', data, pos)[0]
+        pos += 2
+    if pos != n:
+        return None
+    return {'offset': s, 'serializedFieldCount': h, 'currency': currency,
+            'songStates': states, 'selectedCharacter': selected,
+            'lastSelectedPackId': pack, 'lastSelectedDifficulty': diff,
+            'lastSelectedSongSelectSortType': sort1,
+            'lastSecondarySortType': sort2,
+            'packIdToSelectedSongId': pairs,
+            'hasCompletedDiveRecordIntro': intro,
+            'lastSelectedDiveRecordSongId': last_song}
+
+
+def find_arcade(data):
+    """定位文件末尾的街机模式状态块"""
+    for s in range(len(data) - 1, -1, -1):
+        if data[s] not in (7, 10):
+            continue
+        got = _arcade_parse_at(data, s)
+        if got is not None:
+            return got
+    return None
+
+
+def decode_arcade(found, idmap=None):
+    idmap = idmap or {}
+    states = sorted(found['songStates'], key=lambda x: x['songId'])
+    for s in states:
+        s['baseName'] = idmap.get(s['songId'])
+    pairs = found['packIdToSelectedSongId']
+    if pairs is not None:
+        pairs = [{'packId': p, 'songId': s, 'baseName': idmap.get(s)}
+                 for p, s in pairs]
+    return {'offset': found['offset'],
+            'serializedFieldCount': found['serializedFieldCount'],
+            'currency': found['currency'],
+            'songStates': states,
+            'selectedCharacter': found['selectedCharacter'],
+            'lastSelectedPackId': found['lastSelectedPackId'],
+            'lastSelectedDifficulty': found['lastSelectedDifficulty'],
+            'lastSelectedSongSelectSortType': found['lastSelectedSongSelectSortType'],
+            'lastSecondarySortType': found['lastSecondarySortType'],
+            'packIdToSelectedSongId': pairs,
+            'hasCompletedDiveRecordIntro': found['hasCompletedDiveRecordIntro'],
+            'lastSelectedDiveRecordSongId': found['lastSelectedDiveRecordSongId']}
+
+
+def _card_record_ok(data, off):
+    """非空卡牌记录是否像真的卡牌"""
+    card_id, recipe_id, packed, color = struct.unpack_from('<4I', data, off)
+    tier = packed & 0xFF
+    is_sr = packed >> 8
+    if tier > 8 or is_sr > 1 or not (1 <= color <= 5):
+        return False
+    atk, dfn = struct.unpack_from('<2d', data, off + 0x10)
+    if not (math.isfinite(atk) and math.isfinite(dfn)
+            and 0 <= atk <= 3e9 and 0 <= dfn <= 3e9):
+        return False
+    created = struct.unpack_from('<I', data, off + 0x34)[0]
+    if created and not (900000000 <= created <= 2500000000):
+        return False
+    return True
+
+
 def find_cards(data):
     """扫卡牌数组，返回 (数组起点, [(槽位下标, 记录偏移)])"""
     best = None
@@ -245,6 +387,8 @@ def find_cards(data):
                  if struct.unpack_from('<I', data, start + 4 + k * CARD_SIZE)[0]]
         owned = struct.unpack_from('<i', data, end)[0]
         if owned != len(slots) or not (0 < owned <= count):
+            continue
+        if start != 3 and not all(_card_record_ok(data, off) for _, off in slots):
             continue
         if best is None or len(slots) > len(best[1]):
             best = (start, slots)
@@ -619,6 +763,7 @@ def load(path, idmap=None):
     story_recs = find_story(data)
     hex_grids = find_hex_grids(data)
     iotas = find_iotas(data)
+    arcade = find_arcade(data)
 
     return {
         'file': str(path),
@@ -636,6 +781,8 @@ def load(path, idmap=None):
         'guids': guids,
         'bonusAreas': [dict(guid=g, **(area_map.get(g) or {})) for g in guids],
         'recipeIds': recipes,
+        'arcade': (decode_arcade(arcade, idmap)
+                   if arcade is not None else None),
         'strings': [{'offset': o, 'text': t} for o, t in strings],
     }
 
@@ -794,6 +941,8 @@ def main():
                     help='列出各遭遇保存过的卡组')
     ap.add_argument('--grids', action='store_true', help='列出配方网格')
     ap.add_argument('--iotas', action='store_true', help='列出粒子库存')
+    ap.add_argument('--arcade', action='store_true',
+                    help='列出 Dive Record 状态')
     ap.add_argument('--map', action='store_true', help='打印文件分区图')
     ap.add_argument('--diff', nargs=2, metavar=('A.sav', 'B.sav'),
                     help='比对两份存档')
@@ -878,6 +1027,31 @@ def main():
         last = hist[-1]
         print('history: %d 条，最新一条 %s d%d %d 分'
               % (len(hist), last['baseName'], last['difficultyIndex'], last['score']))
+    arcade = save['arcade']
+    if arcade:
+        print('Dive Record : 残迹 %d，%d 首歌有状态'
+              % (arcade['currency'], len(arcade['songStates'])))
+        if args.arcade:
+            print()
+            print('%-16s %-6s %-5s %-7s %-10s %s' % (
+                '曲名', 'songId', '失败', '干扰度', '通关位图', '首战已用'))
+            for s in arcade['songStates']:
+                print('  %-14s %-6d %-5d %-7d %-10d %s' % (
+                    s['baseName'] or '?', s['songId'], s['numCurrentFails'],
+                    s['interferenceLevel'], s['clearState'],
+                    s['hasFirstPlayedAfterLocate']))
+            pairs = arcade['packIdToSelectedSongId'] or []
+            print('选曲记忆: character=%d pack=%#06x difficulty=%d sort=%d/%d'
+                  % (arcade['selectedCharacter'], arcade['lastSelectedPackId'],
+                     arcade['lastSelectedDifficulty'],
+                     arcade['lastSelectedSongSelectSortType'],
+                     arcade['lastSecondarySortType']))
+            print('  packIdToSelectedSongId: %s' % ', '.join(
+                '%#06x→%s(%d)' % (p['packId'], p['baseName'] or '?', p['songId'])
+                for p in pairs))
+            print('  看过入場警告=%s，上次选曲 songId=%s'
+                  % (arcade['hasCompletedDiveRecordIntro'],
+                     arcade['lastSelectedDiveRecordSongId']))
     grids = save['hexGrids']
     print('网格: %d 段' % len(grids))
     if args.grids:

@@ -2,7 +2,7 @@
 
 把 In Falsus 的存档读成一份可读的 JSON
 
-读出来的内容包括：**成绩记录**、**卡牌**、**各遭遇保存过的卡组**、**粒子库存**、**剧情进度**、**六边形网格**、**已解锁的配方加成区域**、配方 id 与全文件字符串
+读出来的内容包括：**成绩记录**、**卡牌**、**各遭遇保存过的卡组**、**粒子库存**、**剧情进度**、**六边形网格**、**已解锁的配方加成区域**、**街机模式状态**、配方 id 与全文件字符串
 
 > **免责声明**
 >
@@ -32,8 +32,11 @@
 ### 存档位置
 
 ```
-%USERPROFILE%\AppData\LocalLow\lowiro\infalsus\<SteamID64>\release\savestate_V3.sav
+%USERPROFILE%\AppData\LocalLow\lowiro\infalsus\<SteamID64>\release\savestate_V6.sav
 ```
+
+游戏会在同一目录生成 `savestate_V<数字>.sav`（1.0.8 起是 V6，旧版是 V3）。
+工具自动取其中**修改时间最新**的那份。
 
 
 
@@ -44,6 +47,7 @@ python savefile.py                     # 摘要 + 导出 save_export.json
 python savefile.py --cards             # 卡牌表
 python savefile.py --decks             # 各遭遇保存过的卡组
 python savefile.py --iotas             # 粒子库存
+python savefile.py --arcade             # Dive Record 状态
 python savefile.py --grids             # 配方网格
 python savefile.py --json 别的名.json   # 改导出文件名
 python savefile.py --save <路径>        # 指定存档文件
@@ -71,6 +75,7 @@ python savefile.py --diff A.sav B.sav  # 比对两份存档
 | `hexGrids`          | 六边形网格                     |
 | `guids`             | 已解锁的配方加成区域 GUID      |
 | `bonusAreas`        | 上面那批 GUID 的解读版         |
+| `arcade`            | Dive Record 状态，见下 |
 | `recipeIds`         | 已解锁的配方 id                |
 | `strings`           | 全文件扫出来的字符串，每项 `{offset, text}` |
 
@@ -147,7 +152,7 @@ python savefile.py --diff A.sav B.sav  # 比对两份存档
 
 ### iotas（粒子库存）
 
-库存是 1024 个固定槽位，这里按"堆"给出
+库存是定长槽位（槽位数写在数组头里，会随内容增加翻倍），这里按"堆"给出
 
 | 字段                                | 说明                                                          |
 | ----------------------------------- | ------------------------------------------------------------- |
@@ -199,3 +204,29 @@ python savefile.py --diff A.sav B.sav  # 比对两份存档
 | `areaIndex`                               | 是那个配方里的第几个加成区域（0 基）            |
 | `cells`                                   | 该区域由几个六边形格子组成                      |
 | `effects`                                 | 该区域带几个加成效果                            |
+
+### arcade（街机模式 DIVE RECORD）
+
+1.0.8 新增的街机模式的存档，在文件末尾。
+
+| 字段 | 说明 |
+| ---- | ---- |
+| `offset` / `serializedFieldCount` | 这块在文件里的偏移 / 序列化的字段数（V6 是 `10`，旧 V4/V5 文件是 `7`） |
+| `currency` | 残迹（Remnants）数量 |
+| `songStates[]` | 每首歌的挑战状态，见下 |
+| `selectedCharacter` | 该模式选中的角色 |
+| `lastSelectedPackId` / `lastSelectedDifficulty` | 该模式上次选中的包 / 难度（`0xFFFF` = 无） |
+| `lastSelectedSongSelectSortType` / `lastSecondarySortType` | 选曲排序方式 |
+| `packIdToSelectedSongId[]` | 每个包里上次选中的歌：`{packId, songId, baseName}`
+| `hasCompletedDiveRecordIntro` | 是否看过进入模式的剧透警告 |
+| `lastSelectedDiveRecordSongId` | 该模式上次选中的歌（`0` = 无） |
+
+`songStates[]` 每条 16 字节状态：
+
+| 字段 | 说明 |
+| ---- | ---- |
+| `songId` / `baseName` | 歌曲编号 / 文件名 |
+| `numCurrentFails` | 当前挑战的失败次数 |
+| `interferenceLevel` | 干扰程度（挑战难度；`-1` 是初始/未降低） |
+| `clearState` | 通关进度位图（按难度记已通关的位） |
+| `hasFirstPlayedAfterLocate` | 是否已用掉“追踪后首次挑战免费” |

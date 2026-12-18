@@ -2,7 +2,7 @@
  {
   "songId": 0,
   "baseName": "",
-  "characterId": 0,
+"characterId": 0,
   "previewStartSec": 0.0,
   "previewEndSec": 0.0,
   "charts": []
@@ -27,8 +27,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -36,8 +36,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -45,8 +45,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -55,7 +55,7 @@
     "rating": 11,
     "levelIndicator": "11",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -66,14 +66,14 @@
   "characterId": 0,
   "previewStartSec": 50.704002380371094,
   "previewEndSec": 84.50000762939453,
-  "charts": [
-   {
-    "chartId": "alterededge0",
-    "difficulty": "Hard",
-    "rating": 2,
+"charts": [
+    {
+        "chartId": "alterededge0",
+        "difficulty": "Hard",
+        "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -81,8 +81,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -90,8 +90,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -100,7 +100,7 @@
     "rating": 11,
     "levelIndicator": "11",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -126,7 +126,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -135,7 +135,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -144,7 +144,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -152,8 +152,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -170,8 +170,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -179,8 +179,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -188,8 +188,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -197,8 +197,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -215,8 +215,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "en + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -225,7 +225,7 @@
     "rating": 5,
     "levelIndicator": "5",
     "chartDesigner": "en",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -234,151 +234,151 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "en",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
-   {
+{
     "chartId": "chronomia3",
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
-   }
-  ]
- },
- {
-  "songId": 8,
-  "baseName": "chronophobia",
-  "characterId": 0,
-  "previewStartSec": 28.974000930786133,
-  "previewEndSec": 54.000003814697266,
-  "charts": [
-   {
+}
+]
+},
+{
+"songId": 8,
+"baseName": "chronophobia",
+"characterId": 0,
+"previewStartSec": 28.974000930786133,
+"previewEndSec": 54.000003814697266,
+"charts": [
+{
     "chartId": "chronophobia0",
     "difficulty": "Hard",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "chronophobia1",
     "difficulty": "Expert",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "chronophobia2",
     "difficulty": "Extreme",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "chronophobia3",
     "difficulty": "Special",
     "rating": 14,
     "levelIndicator": "14",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   }
-  ]
- },
- {
-  "songId": 9,
-  "baseName": "codeleviathan",
-  "characterId": 0,
-  "previewStartSec": 113.3530044555664,
-  "previewEndSec": 142.802001953125,
-  "charts": [
-   {
+}
+]
+},
+{
+"songId": 9,
+"baseName": "codeleviathan",
+"characterId": 0,
+"previewStartSec": 113.3530044555664,
+"previewEndSec": 142.802001953125,
+"charts": [
+{
     "chartId": "codeleviathan0",
     "difficulty": "Hard",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "codeleviathan1",
     "difficulty": "Expert",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "codeleviathan2",
     "difficulty": "Extreme",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "codeleviathan3",
     "difficulty": "Special",
     "rating": 14,
     "levelIndicator": "14",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   }
-  ]
- },
- {
-  "songId": 10,
-  "baseName": "coldsea",
-  "characterId": 0,
-  "previewStartSec": 113.1030044555664,
-  "previewEndSec": 146.2050018310547,
-  "charts": [
-   {
+}
+]
+},
+{
+"songId": 10,
+"baseName": "coldsea",
+"characterId": 0,
+"previewStartSec": 113.1030044555664,
+"previewEndSec": 146.2050018310547,
+"charts": [
+{
     "chartId": "coldsea0",
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "coldsea1",
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "coldsea2",
     "difficulty": "Extreme",
-    "rating": 10,
-    "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "rating": 11,
+    "levelIndicator": "11",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "coldsea3",
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -388,15 +388,15 @@
   "baseName": "cryogenic",
   "characterId": 0,
   "previewStartSec": 68.2750015258789,
-  "previewEndSec": 93.1030044555664,
-  "charts": [
+"previewEndSec": 93.1030044555664,
+"charts": [
    {
     "chartId": "cryogenic0",
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -404,8 +404,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -413,8 +413,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -422,8 +422,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -440,8 +440,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -449,8 +449,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -458,8 +458,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -467,8 +467,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -485,8 +485,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -494,8 +494,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -503,8 +503,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -512,8 +512,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -530,8 +530,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -539,8 +539,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -548,8 +548,8 @@
     "difficulty": "Extreme",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -557,8 +557,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -575,8 +575,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -584,8 +584,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -593,8 +593,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -602,8 +602,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -621,7 +621,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -630,7 +630,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -639,7 +639,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -647,8 +647,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -665,8 +665,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -674,8 +674,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -683,8 +683,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -692,8 +692,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -710,8 +710,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -719,8 +719,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -728,8 +728,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -737,8 +737,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -755,8 +755,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -764,8 +764,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -773,8 +773,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -782,8 +782,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -800,8 +800,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -809,8 +809,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -818,8 +818,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -827,8 +827,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -845,8 +845,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -854,8 +854,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -863,8 +863,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -872,8 +872,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -891,7 +891,7 @@
     "rating": 2,
     "levelIndicator": "2",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -900,7 +900,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -909,7 +909,7 @@
     "rating": 9,
     "levelIndicator": "9",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -917,8 +917,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -935,8 +935,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster + Nitro",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster + nitro",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -944,8 +944,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster + Nitro",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster + nitro",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -953,8 +953,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster + Nitro",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster + nitro",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -962,8 +962,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -980,8 +980,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -989,8 +989,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -998,8 +998,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1007,8 +1007,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1025,35 +1025,35 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "kirapico1",
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "kirapico2",
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
-   },
-   {
+},
+{
     "chartId": "kirapico3",
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1070,8 +1070,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1079,8 +1079,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1088,8 +1088,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1097,8 +1097,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1115,8 +1115,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1124,8 +1124,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1133,8 +1133,8 @@
     "difficulty": "Extreme",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1142,8 +1142,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1160,8 +1160,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1169,8 +1169,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1178,8 +1178,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1187,8 +1187,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1206,7 +1206,7 @@
     "rating": 4,
     "levelIndicator": "4",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1215,7 +1215,7 @@
     "rating": 7,
     "levelIndicator": "7",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1224,7 +1224,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1233,7 +1233,7 @@
     "rating": 12,
     "levelIndicator": "12",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1250,8 +1250,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1259,8 +1259,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1268,8 +1268,8 @@
     "difficulty": "Extreme",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1277,8 +1277,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "sorae + Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1296,7 +1296,7 @@
     "rating": 2,
     "levelIndicator": "2",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1305,7 +1305,7 @@
     "rating": 5,
     "levelIndicator": "5",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1314,7 +1314,7 @@
     "rating": 9,
     "levelIndicator": "9",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1322,8 +1322,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1340,8 +1340,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1349,8 +1349,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1358,8 +1358,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1368,7 +1368,7 @@
     "rating": 12,
     "levelIndicator": "12",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1386,7 +1386,7 @@
     "rating": 2,
     "levelIndicator": "2",
     "chartDesigner": "",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1395,7 +1395,7 @@
     "rating": 5,
     "levelIndicator": "5",
     "chartDesigner": "",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1404,7 +1404,7 @@
     "rating": 9,
     "levelIndicator": "9",
     "chartDesigner": "",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1412,8 +1412,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1430,8 +1430,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1439,8 +1439,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1448,8 +1448,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1457,8 +1457,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1475,8 +1475,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1484,8 +1484,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1493,8 +1493,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1502,8 +1502,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1520,8 +1520,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "en + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1529,8 +1529,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "en + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1538,8 +1538,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "en + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1547,8 +1547,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1565,8 +1565,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1574,8 +1574,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1583,8 +1583,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1592,8 +1592,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1610,8 +1610,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1619,8 +1619,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1628,8 +1628,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1637,8 +1637,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1655,8 +1655,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1664,8 +1664,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1673,8 +1673,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1683,7 +1683,7 @@
     "rating": 12,
     "levelIndicator": "12",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1700,8 +1700,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1709,8 +1709,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1718,8 +1718,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1727,8 +1727,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1745,8 +1745,8 @@
     "difficulty": "Hard",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1754,8 +1754,8 @@
     "difficulty": "Expert",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1763,8 +1763,8 @@
     "difficulty": "Extreme",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1772,8 +1772,8 @@
     "difficulty": "Special",
     "rating": 14,
     "levelIndicator": "14",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1790,8 +1790,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Nitro + Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "nitro + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1799,8 +1799,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Nitro + Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "nitro + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1808,8 +1808,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1817,8 +1817,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1835,8 +1835,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1844,8 +1844,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1853,8 +1853,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1862,8 +1862,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1881,7 +1881,7 @@
     "rating": 4,
     "levelIndicator": "4",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1890,7 +1890,7 @@
     "rating": 7,
     "levelIndicator": "7",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1899,7 +1899,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1907,8 +1907,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster + Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster + dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1925,8 +1925,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1934,8 +1934,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1943,8 +1943,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster + Nitro",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster + nitro",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1952,8 +1952,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster + Nitro",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster + nitro",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -1970,8 +1970,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1979,8 +1979,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Nitro + Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "nitro + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1988,8 +1988,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -1997,8 +1997,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2016,7 +2016,7 @@
     "rating": 4,
     "levelIndicator": "4",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2025,7 +2025,7 @@
     "rating": 7,
     "levelIndicator": "7",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2034,7 +2034,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2043,7 +2043,7 @@
     "rating": 12,
     "levelIndicator": "12",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2060,8 +2060,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2069,8 +2069,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2078,8 +2078,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2087,8 +2087,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2106,7 +2106,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2115,7 +2115,7 @@
     "rating": 7,
     "levelIndicator": "7",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2124,7 +2124,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2132,8 +2132,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2150,8 +2150,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2159,8 +2159,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2168,8 +2168,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2177,8 +2177,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2195,8 +2195,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2204,8 +2204,8 @@
     "difficulty": "Expert",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2213,8 +2213,8 @@
     "difficulty": "Extreme",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "sorae + Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2222,8 +2222,8 @@
     "difficulty": "Special",
     "rating": 14,
     "levelIndicator": "14",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2240,8 +2240,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2249,8 +2249,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2258,8 +2258,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2267,8 +2267,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2286,7 +2286,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2295,7 +2295,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2304,7 +2304,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2313,7 +2313,7 @@
     "rating": 13,
     "levelIndicator": "13",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2330,8 +2330,8 @@
     "difficulty": "Hard",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2339,17 +2339,17 @@
     "difficulty": "Expert",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
     "chartId": "tokonagi2",
     "difficulty": "Extreme",
-    "rating": 12,
-    "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "rating": 13,
+    "levelIndicator": "13",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2357,8 +2357,8 @@
     "difficulty": "Special",
     "rating": 15,
     "levelIndicator": "15",
-    "chartDesigner": "Toaster + sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2375,8 +2375,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2384,8 +2384,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2393,8 +2393,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2403,7 +2403,7 @@
     "rating": 12,
     "levelIndicator": "12",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2420,8 +2420,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2429,8 +2429,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2438,8 +2438,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2447,8 +2447,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2465,8 +2465,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Nitro + Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "nitro + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2474,8 +2474,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Nitro + Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "nitro + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2483,8 +2483,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2492,8 +2492,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2510,8 +2510,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2519,8 +2519,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2528,8 +2528,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2538,7 +2538,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2555,8 +2555,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2564,8 +2564,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2573,8 +2573,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2582,8 +2582,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2600,8 +2600,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2609,8 +2609,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2618,8 +2618,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2627,8 +2627,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2645,8 +2645,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2654,8 +2654,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2663,8 +2663,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2672,8 +2672,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2690,8 +2690,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2699,8 +2699,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2708,8 +2708,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2717,8 +2717,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2736,7 +2736,7 @@
     "rating": 2,
     "levelIndicator": "2",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2745,7 +2745,7 @@
     "rating": 4,
     "levelIndicator": "4",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2754,7 +2754,7 @@
     "rating": 9,
     "levelIndicator": "9",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2763,7 +2763,7 @@
     "rating": 11,
     "levelIndicator": "11",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2781,7 +2781,7 @@
     "rating": 1,
     "levelIndicator": "1",
     "chartDesigner": "en",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2790,7 +2790,7 @@
     "rating": 4,
     "levelIndicator": "4",
     "chartDesigner": "en",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2799,7 +2799,7 @@
     "rating": 8,
     "levelIndicator": "8",
     "chartDesigner": "en",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2807,8 +2807,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "en + Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "en + toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2826,7 +2826,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2835,7 +2835,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2844,7 +2844,7 @@
     "rating": 9,
     "levelIndicator": "9",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2852,8 +2852,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2879,7 +2879,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2888,7 +2888,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2897,7 +2897,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2905,8 +2905,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "Dex + Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "dex + toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2924,7 +2924,7 @@
     "rating": 3,
     "levelIndicator": "3",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner1",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2933,7 +2933,7 @@
     "rating": 6,
     "levelIndicator": "6",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner2",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2942,7 +2942,7 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2951,7 +2951,7 @@
     "rating": 12,
     "levelIndicator": "12",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -2968,8 +2968,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2977,8 +2977,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2986,8 +2986,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -2995,8 +2995,8 @@
     "difficulty": "Special",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3013,8 +3013,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3022,8 +3022,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3031,8 +3031,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "Dex",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3040,8 +3040,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3066,8 +3066,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3075,8 +3075,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3085,16 +3085,16 @@
     "rating": 10,
     "levelIndicator": "10",
     "chartDesigner": "sorae",
-    "jacketDesigner": "jacketDesigner3",
+    "jacketDesigner": "",
     "available": true
    },
    {
     "chartId": "albedo3",
     "difficulty": "Special",
-    "rating": 12,
-    "levelIndicator": "12",
-    "chartDesigner": "Toaster + sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "rating": 13,
+    "levelIndicator": "13",
+    "chartDesigner": "toaster + sorae",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3111,8 +3111,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3120,8 +3120,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3129,8 +3129,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3138,8 +3138,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3165,8 +3165,8 @@
     "difficulty": "Expert",
     "rating": 0,
     "levelIndicator": "?",
-    "chartDesigner": "ChartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": false
    },
    {
@@ -3210,8 +3210,8 @@
     "difficulty": "Expert",
     "rating": 0,
     "levelIndicator": "?",
-    "chartDesigner": "ChartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": false
    },
    {
@@ -3246,8 +3246,8 @@
     "difficulty": "Hard",
     "rating": 0,
     "levelIndicator": "?",
-    "chartDesigner": "ChartDesigner1",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": false
    },
    {
@@ -3280,44 +3280,229 @@
   ]
  },
  {
-  "songId": 0,
-  "baseName": "",
+  "songId": 77,
+  "baseName": "disruptorarray",
   "characterId": 0,
-  "previewStartSec": 0.0,
-  "previewEndSec": 0.0,
-  "charts": []
+  "previewStartSec": 99.88800811767578,
+  "previewEndSec": 124.9330062866211,
+  "charts": [
+   {
+    "chartId": "disruptorarray0",
+    "difficulty": "Hard",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "disruptorarray1",
+    "difficulty": "Expert",
+    "rating": 8,
+    "levelIndicator": "8",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "disruptorarray2",
+    "difficulty": "Extreme",
+    "rating": 11,
+    "levelIndicator": "11",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "disruptorarray3",
+    "difficulty": "Special",
+    "rating": 14,
+    "levelIndicator": "14",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
  },
  {
-  "songId": 0,
-  "baseName": "",
+  "songId": 78,
+  "baseName": "kuukansouzou",
   "characterId": 0,
-  "previewStartSec": 0.0,
-  "previewEndSec": 0.0,
-  "charts": []
+  "previewStartSec": 46.95600128173828,
+  "previewEndSec": 74.78300476074219,
+  "charts": [
+   {
+    "chartId": "kuukansouzou0",
+    "difficulty": "Hard",
+    "rating": 3,
+    "levelIndicator": "3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "kuukansouzou1",
+    "difficulty": "Expert",
+    "rating": 6,
+    "levelIndicator": "6",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "kuukansouzou2",
+    "difficulty": "Extreme",
+    "rating": 10,
+    "levelIndicator": "10",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "kuukansouzou3",
+    "difficulty": "Special",
+    "rating": 12,
+    "levelIndicator": "12",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
  },
  {
-  "songId": 0,
-  "baseName": "",
+  "songId": 79,
+  "baseName": "megameteor",
   "characterId": 0,
-  "previewStartSec": 0.0,
-  "previewEndSec": 0.0,
-  "charts": []
+  "previewStartSec": 62.88500213623047,
+  "previewEndSec": 85.98700714111328,
+  "charts": [
+   {
+    "chartId": "megameteor0",
+    "difficulty": "Hard",
+    "rating": 4,
+    "levelIndicator": "4",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "megameteor1",
+    "difficulty": "Expert",
+    "rating": 7,
+    "levelIndicator": "7",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "megameteor2",
+    "difficulty": "Extreme",
+    "rating": 10,
+    "levelIndicator": "10",
+    "chartDesigner": "sorae + toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "megameteor3",
+    "difficulty": "Special",
+    "rating": 13,
+    "levelIndicator": "13",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
  },
  {
-  "songId": 0,
-  "baseName": "",
+  "songId": 80,
+  "baseName": "technopolis",
   "characterId": 0,
-  "previewStartSec": 0.0,
-  "previewEndSec": 0.0,
-  "charts": []
+  "previewStartSec": 103.8800048828125,
+  "previewEndSec": 132.53700256347656,
+  "charts": [
+   {
+    "chartId": "technopolis0",
+    "difficulty": "Hard",
+    "rating": 2,
+    "levelIndicator": "2",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "technopolis1",
+    "difficulty": "Expert",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "technopolis2",
+    "difficulty": "Extreme",
+    "rating": 9,
+    "levelIndicator": "9",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "technopolis3",
+    "difficulty": "Special",
+    "rating": 13,
+    "levelIndicator": "13",
+    "chartDesigner": "nitro + toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
  },
  {
-  "songId": 0,
-  "baseName": "",
+  "songId": 81,
+  "baseName": "yumenohajimari",
   "characterId": 0,
-  "previewStartSec": 0.0,
-  "previewEndSec": 0.0,
-  "charts": []
+  "previewStartSec": 22.040000915527344,
+  "previewEndSec": 51.428001403808594,
+  "charts": [
+   {
+    "chartId": "yumenohajimari0",
+    "difficulty": "Hard",
+    "rating": 2,
+    "levelIndicator": "2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "yumenohajimari1",
+    "difficulty": "Expert",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "yumenohajimari2",
+    "difficulty": "Extreme",
+    "rating": 8,
+    "levelIndicator": "8",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "yumenohajimari3",
+    "difficulty": "Special",
+    "rating": 10,
+    "levelIndicator": "10",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
  },
  {
   "songId": 82,
@@ -3331,8 +3516,8 @@
     "difficulty": "Hard",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3340,17 +3525,17 @@
     "difficulty": "Expert",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "Toaster",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
     "chartId": "kuukaku2",
     "difficulty": "Extreme",
-    "rating": 11,
-    "levelIndicator": "11",
-    "chartDesigner": "sorae + Toaster",
-    "jacketDesigner": "jacketDesigner3",
+    "rating": 12,
+    "levelIndicator": "12",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3358,8 +3543,8 @@
     "difficulty": "Special",
     "rating": 14,
     "levelIndicator": "14",
-    "chartDesigner": "Toaster + sorae",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3384,8 +3569,8 @@
     "difficulty": "Hard",
     "rating": 1,
     "levelIndicator": "1",
-    "chartDesigner": "chartDesigner1",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3393,8 +3578,8 @@
     "difficulty": "Expert",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "chartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3402,8 +3587,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "chartDesigner3",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3411,8 +3596,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "chartDesigner4",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3437,8 +3622,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "chartDesigner1",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "dex + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3446,8 +3631,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "chartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "dex + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3455,8 +3640,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "chartDesigner3",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "dex + toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3464,8 +3649,8 @@
     "difficulty": "Special",
     "rating": 13,
     "levelIndicator": "13",
-    "chartDesigner": "chartDesigner4",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3482,8 +3667,8 @@
     "difficulty": "Hard",
     "rating": 2,
     "levelIndicator": "2",
-    "chartDesigner": "chartDesigner1",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3491,8 +3676,8 @@
     "difficulty": "Expert",
     "rating": 5,
     "levelIndicator": "5",
-    "chartDesigner": "chartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3500,8 +3685,8 @@
     "difficulty": "Extreme",
     "rating": 8,
     "levelIndicator": "8",
-    "chartDesigner": "chartDesigner3",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3509,8 +3694,8 @@
     "difficulty": "Special",
     "rating": 11,
     "levelIndicator": "11",
-    "chartDesigner": "chartDesigner4",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3527,8 +3712,8 @@
     "difficulty": "Hard",
     "rating": 3,
     "levelIndicator": "3",
-    "chartDesigner": "chartDesigner1",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3536,8 +3721,8 @@
     "difficulty": "Expert",
     "rating": 6,
     "levelIndicator": "6",
-    "chartDesigner": "chartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3545,8 +3730,8 @@
     "difficulty": "Extreme",
     "rating": 9,
     "levelIndicator": "9",
-    "chartDesigner": "chartDesigner3",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3554,8 +3739,8 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "chartDesigner4",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    }
   ]
@@ -3572,8 +3757,8 @@
     "difficulty": "Hard",
     "rating": 4,
     "levelIndicator": "4",
-    "chartDesigner": "chartDesigner1",
-    "jacketDesigner": "jacketDesigner1",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3581,8 +3766,8 @@
     "difficulty": "Expert",
     "rating": 7,
     "levelIndicator": "7",
-    "chartDesigner": "chartDesigner2",
-    "jacketDesigner": "jacketDesigner2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3590,8 +3775,8 @@
     "difficulty": "Extreme",
     "rating": 10,
     "levelIndicator": "10",
-    "chartDesigner": "chartDesigner3",
-    "jacketDesigner": "jacketDesigner3",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
     "available": true
    },
    {
@@ -3599,8 +3784,368 @@
     "difficulty": "Special",
     "rating": 12,
     "levelIndicator": "12",
-    "chartDesigner": "chartDesigner4",
-    "jacketDesigner": "jacketDesigner4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 90,
+  "baseName": "gracesofheaven",
+  "characterId": 0,
+  "previewStartSec": 45.51700210571289,
+  "previewEndSec": 78.62000274658203,
+  "charts": [
+   {
+    "chartId": "gracesofheaven0",
+    "difficulty": "Hard",
+    "rating": 1,
+    "levelIndicator": "1",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "gracesofheaven1",
+    "difficulty": "Expert",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "gracesofheaven2",
+    "difficulty": "Extreme",
+    "rating": 8,
+    "levelIndicator": "8",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "gracesofheaven3",
+    "difficulty": "Special",
+    "rating": 11,
+    "levelIndicator": "11",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 91,
+  "baseName": "hercules",
+  "characterId": 0,
+  "previewStartSec": 21.750001907348633,
+  "previewEndSec": 49.500003814697266,
+  "charts": [
+   {
+    "chartId": "hercules0",
+    "difficulty": "Hard",
+    "rating": 3,
+    "levelIndicator": "3",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "hercules1",
+    "difficulty": "Expert",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "hercules2",
+    "difficulty": "Extreme",
+    "rating": 9,
+    "levelIndicator": "9",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "hercules3",
+    "difficulty": "Special",
+    "rating": 12,
+    "levelIndicator": "12",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 92,
+  "baseName": "seethelights",
+  "characterId": 0,
+  "previewStartSec": 21.176000595092773,
+  "previewEndSec": 49.41100311279297,
+  "charts": [
+   {
+    "chartId": "seethelights0",
+    "difficulty": "Hard",
+    "rating": 3,
+    "levelIndicator": "3",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "seethelights1",
+    "difficulty": "Expert",
+    "rating": 6,
+    "levelIndicator": "6",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "seethelights2",
+    "difficulty": "Extreme",
+    "rating": 9,
+    "levelIndicator": "9",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "seethelights3",
+    "difficulty": "Special",
+    "rating": 12,
+    "levelIndicator": "12",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 93,
+  "baseName": "twisteddropparty",
+  "characterId": 0,
+  "previewStartSec": 98.4000015258789,
+  "previewEndSec": 127.20000457763672,
+  "charts": [
+   {
+    "chartId": "twisteddropparty0",
+    "difficulty": "Hard",
+    "rating": 4,
+    "levelIndicator": "4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "twisteddropparty1",
+    "difficulty": "Expert",
+    "rating": 7,
+    "levelIndicator": "7",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "twisteddropparty2",
+    "difficulty": "Extreme",
+    "rating": 9,
+    "levelIndicator": "9",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "twisteddropparty3",
+    "difficulty": "Special",
+    "rating": 13,
+    "levelIndicator": "13",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 94,
+  "baseName": "hoperewrites",
+  "characterId": 0,
+  "previewStartSec": 100.54000854492188,
+  "previewEndSec": 132.9720001220703,
+  "charts": [
+   {
+    "chartId": "hoperewrites0",
+    "difficulty": "Hard",
+    "rating": 4,
+    "levelIndicator": "4",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "hoperewrites1",
+    "difficulty": "Expert",
+    "rating": 7,
+    "levelIndicator": "7",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "hoperewrites2",
+    "difficulty": "Extreme",
+    "rating": 10,
+    "levelIndicator": "10",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "hoperewrites3",
+    "difficulty": "Special",
+    "rating": 13,
+    "levelIndicator": "13",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 95,
+  "baseName": "windagain",
+  "characterId": 0,
+  "previewStartSec": 100.54000854492188,
+  "previewEndSec": 132.9720001220703,
+  "charts": [
+   {
+    "chartId": "windagain0",
+    "difficulty": "Hard",
+    "rating": 2,
+    "levelIndicator": "2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "windagain1",
+    "difficulty": "Expert",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "windagain2",
+    "difficulty": "Extreme",
+    "rating": 8,
+    "levelIndicator": "8",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "windagain3",
+    "difficulty": "Special",
+    "rating": 11,
+    "levelIndicator": "11",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 96,
+  "baseName": "anothersphere",
+  "characterId": 0,
+  "previewStartSec": 44.444000244140625,
+  "previewEndSec": 76.44400024414062,
+  "charts": [
+   {
+    "chartId": "anothersphere0",
+    "difficulty": "Hard",
+    "rating": 2,
+    "levelIndicator": "2",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "anothersphere1",
+    "difficulty": "Expert",
+    "rating": 5,
+    "levelIndicator": "5",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "anothersphere2",
+    "difficulty": "Extreme",
+    "rating": 8,
+    "levelIndicator": "8",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "anothersphere3",
+    "difficulty": "Special",
+    "rating": 11,
+    "levelIndicator": "11",
+    "chartDesigner": "toaster",
+    "jacketDesigner": "",
+    "available": true
+   }
+  ]
+ },
+ {
+  "songId": 97,
+  "baseName": "elysium",
+  "characterId": 0,
+  "previewStartSec": 30.000001907348633,
+  "previewEndSec": 51.000003814697266,
+  "charts": [
+   {
+    "chartId": "elysium0",
+    "difficulty": "Hard",
+    "rating": 3,
+    "levelIndicator": "3",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "elysium1",
+    "difficulty": "Expert",
+    "rating": 6,
+    "levelIndicator": "6",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "elysium2",
+    "difficulty": "Extreme",
+    "rating": 9,
+    "levelIndicator": "9",
+    "chartDesigner": "dex",
+    "jacketDesigner": "",
+    "available": true
+   },
+   {
+    "chartId": "elysium3",
+    "difficulty": "Special",
+    "rating": 12,
+    "levelIndicator": "12",
+    "chartDesigner": "sorae",
+    "jacketDesigner": "",
     "available": true
    }
   ]
